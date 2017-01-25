@@ -29,3 +29,33 @@ This document is intended for BOD, RB, Management and Technology Team.
 This report is written primarily by the Noolaham Technical Lead, based on several years of experience contributing to Noolaham Foundation.  Limited literature review and Noolaham executive inputs were also used in writing this report.  
 
 == Table Of Contents ==
+<poem>
+Purpose of the Document
+Audience
+Methodology
+Background
+Definitions
+Challenges
+Major Goals - Three Years
+Strategic Priorities
+Action Plan
+  Approaches to Technology Development
+  Research, Collaboration, Development and Innovation
+  Develop Interoperable Digital Preservation/Repository System
+  Systematization of Digitization and Preservation Services
+Core Technical Competencies
+  Digital Preservation Technologies
+  Digital Library and Delivery Mechanisms
+  Documentation Technologies (Information Capture)
+  Enabling Technologies
+  Operational Technologies
+Key Projects
+References
+Appendix 1 - Metadata
+Appendix 2 - E-book
+  E-book Formats
+  E-book Readers
+  E-Book Creation and Conversion
+Appendix 3 - Technology Project Development Lifecycle
+Appendix 4 - Digital Library Software Evaluation Metrics - High Level (Draft)
+</poem>
