@@ -1,0 +1,31 @@
+{| class="wikitable"
+|-
+|Title
+|Noolaham Foundation’s Technology Roadmap
+|-
+|Document Type
+|Report
+|-
+|Security Classification
+|BOD, RB, Management
+|-
+|Department
+|NF Technology
+|-
+|Author (s)
+|Natkeeran L. Kanthan
+|-
+|Version
+|Initial Draft - Sep 15, 2014 <br/> Second Draft - Sep 26, 2014<br/>(Incorporate comments from Ramanesh and Gopi)
+|-
+|}
+== Purpose of the Document ==
+The purpose of this document is to analyze the current technological state of the Noolaham Foundation, assess its near and long term technical needs and identify strategies to develop the technical, organizational and resource infrastructure needed to support those needs.
+
+== Audience ==
+This document is intended for BOD, RB, Management and Technology Team.
+
+== Methodology ==
+This report is written primarily by the Noolaham Technical Lead, based on several years of experience contributing to Noolaham Foundation.  Limited literature review and Noolaham executive inputs were also used in writing this report.  
+
+== Table Of Contents ==
