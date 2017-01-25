@@ -60,7 +60,7 @@ Appendix 3 - Technology Project Development Lifecycle
 Appendix 4 - Digital Library Software Evaluation Metrics - High Level (Draft)
 </poem>
 
-Background
+== Background ==
 Noolaham Foundation’s core mission is to document, digitally preserve and make freely accessible all knowledge relating to Tamil speaking communities of Sri Lanka.  Digital preservation technology is at the heart of its mission.  Technological infrastructure along with organizational infrastructure and requisite resources form the “three-legged stool” on top of which the Foundation stands.
 
 Digital preservation is a rapidly evolving multi faceted field, encompassing library and information sciences, archival science, data sciences, computer science and digital humanities.  Digital preservation systems consists of software, hardware, standards and institutional and organizational setups.  Such complexity poses significant challenges in meeting Noolaham Foundation’s technical needs.
@@ -69,80 +69,79 @@ In 2006, Noolaham Foundation began as an amature and voluteer effort to bring pr
 
 As Noolaham Foundation transition’s into a mature archival institution, the executive/regulatory board of the Foundation requested a clear assessment of its technological infrastructure, challenges, needs and strategies.  This report was prepared to address that request.
 
-Definitions
+== Definitions ==
 This report will use various technical terms and concepts that may not be familiar to some readers.  Thus, they are defined below:
 
-A Resource is physical or digital unit that has informational and/or cultural value.
+A '''Resource''' is physical or digital unit that has informational and/or cultural value.
 
-A Digital Object or Digital Resource refers to a “logically meaningful unit that is deposited
+A '''Digital Object''' or '''Digital Resource''' refers to a “logically meaningful unit that is deposited
 with an archive”.  Essentially it consists of datastreams of the resource and metadata about the content of the datastreams.  
 
-Digital Preservation “is defined as the managed activities necessary: 1) For the long term maintenance of a byte stream (including metadata) sufficient to reproduce a suitable facsimile of the original document and 2) For the continued accessibility of the document contents through time and changing technology”.
+'''Digital Preservation''' “is defined as the managed activities necessary: 
+# For the long term maintenance of a byte stream (including metadata) sufficient to reproduce a suitable facsimile of the original document and 
+#For the continued accessibility of the document contents through time and changing technology”.
 
-Digital Repository or Digital Archive is an organizational and technical mechanism for collecting, storing, using and managing digital resources.
+'''Digital Repository''' or Digital Archive is an organizational and technical mechanism for collecting, storing, using and managing digital resources.
 
-Digital Library is used to refer to the user gateways to digital resources.  
+'''Digital Library''' is used to refer to the user gateways to digital resources.  
 
-Digitization refers to the process of converting physical resources to digital resources; for example by scanning.  
+'''Digitization''' refers to the process of converting physical resources to digital resources; for example by scanning.  
 
-Ingestion is the process whereby a collection of digital objects are automatically or semi-automatically deposited within a digital repository.
-Challenges
+'''Ingestion''' is the process whereby a collection of digital objects are automatically or semi-automatically deposited within a digital repository.
+
+== Challenges ==
 Noolaham Foundation faces technical, organizational and resource challenges in meeting its evolving technology needs.
 
-Although Noolaham Foundation has recognized the importance of technology, adequate resources are not allocated to address the demand .  Noolaham has failed to invest in technology.  
+Although Noolaham Foundation has recognized the importance of technology, adequate resources are not allocated to address the demand .  Noolaham has '''failed to invest in technology.  '''
 
-Noolaham Foundation lacks core technical competencies.  Noolaham stakeholders, including Board and the Executive lack adequate understanding about the complexities involved in digital preservation.  Thus, education and communication about issues around long term digital preservation is vital.
+Noolaham Foundation '''lacks''' core technical competencies.  Noolaham stakeholders, including Board and the Executive lack adequate understanding about the complexities involved in digital preservation.  Thus, education and communication about issues around long term digital preservation is vital.
 
-Noolaham Foundation needs to build capacity to undertake research, development and maintenance of the technical infrastructure needed for a digital archiving institution.  Noolaham Foundation, being an organization in transition, has little experience in managing volunteers or contractors for technical projects.  
+Noolaham Foundation needs to build capacity to undertake '''research, development and maintenance''' of the technical infrastructure needed for a digital archiving institution.  Noolaham Foundation, being an organization in transition, has little experience in managing volunteers or contractors for technical projects.  
 
-Noolaham Foundation lacks adequate secure backup systems of its digital objects.  It lacks a LOCKSS system, that can aid in preservation of public domain and Creative Commons licensed resources.
+Noolaham Foundation '''lacks adequate secure backup systems''' of its digital objects.  It lacks a LOCKSS system, that can aid in preservation of public domain and Creative Commons licensed resources.
 
-Noolaham Foundation organizational and technical setup does not adequately enforce copyrights management policies.
+Noolaham Foundation organizational and technical setup '''does not adequately enforce copyrights management policies.'''
 
-Noolaham Foundation lacks adequate conceptualization or modeling for digital objects.  
+Noolaham Foundation lacks adequate conceptualization or modeling for '''digital objects.'''
 
-Noolaham Foundation aims to digitally preserve and share a diverse set of collections from a varied number of sources.  Technical architecture for archival repositories that support different types of data such as images, video, audio, websites, presentations (ppts) and text is a major challenge.
+Noolaham Foundation aims to digitally preserve and share a diverse set of collections from a varied number of sources.  '''Technical architecture for archival repositories''' that support different types of data such as images, video, audio, websites, presentations (ppts) and text is a major challenge.
 
-Noolaham Foundation is organized into Chapters and it undertakes diverse set of projects with collaborating organizations.  The current centralized digital repository architecture  technically and organizationally cannot adequately support this requirement.
+Noolaham Foundation is organized into Chapters and it undertakes diverse set of projects with collaborating organizations.  The current '''centralized digital repository architecture''' technically and organizationally cannot adequately support this requirement.
 
-Interoperability, persistent digital object identification, metadata services are lacking in the current repository architecture.
+'''Interoperability''', persistent '''digital object identification''', metadata services are lacking in the current repository architecture.
 
-Noolaham lacks Collections Services or Mechanisms other than a static portal.
+Noolaham lacks '''Collections Services or Mechanisms''' other than a static portal.
 
-Noolaham Foundation finds it difficult to adopt international standards for archival scanning, categorization, digital preservation and metadata (administrative, descriptive, structural/technical) development.  
+Noolaham Foundation finds it '''difficult to adopt international standards''' for archival scanning, categorization, digital preservation and metadata (administrative, descriptive, structural/technical) development.  
 
-Currently, the digitization process is centralized, manual and labour intensive.  Labour intensive manual processes imped scaling up of operations.
+Currently, the digitization process is '''centralized, manual and labour intensive.'''  Labour intensive manual processes imped scaling up of operations.
 
-Noolaham Foundation’s delivery mechanisms, including Digital Library are not designed to support archival repositories.  For example, the digital library lacks accurate general search, metadata based search, browsability and user community features such as reviews.
+Noolaham Foundation’s delivery mechanisms, including Digital Library are '''not designed to support archival repositories.'''  For example, the digital library lacks accurate general search, metadata based search, browsability and user community features such as reviews.
 
-Noolaham Foundation lack effective offline delivery mechanisms.  
+Noolaham Foundation lack effective '''offline delivery mechanisms.'''
 
-Noolaham Foundation does not take advantage of crowd sourcing or user driven project models.  
+Noolaham Foundation does not take advantage of '''crowd sourcing''' or user driven project models.  
 
-Noolaham Foundation does not have review or audit mechanisms for its technical systems.  It does not distill best practices from successful or failed projects.  
+Noolaham Foundation '''does not have review or audit mechanisms''' for its technical systems.  It does not distill best practices from successful or failed projects.  
 
-Developing a community of practice focused on digital preservation and related technologies, is yet to be expedited.  It has failed to build links with mainstream technically focused organizations.  
+Developing a '''community of practice''' focused on digital preservation and related technologies, is yet to be expedited.  It has failed to build links with mainstream technically focused organizations.  
 
-Noolaham Foundation lacks a knowledge base (ideas, resources, notes, contacts) regarding technical matters relating to digital preservation, digital library, digitization, information and library sciences, museology, data sciences etc.
-Major Goals - Three Years
+Noolaham Foundation '''lacks a knowledge base''' (ideas, resources, notes, contacts) regarding technical matters relating to digital preservation, digital library, digitization, information and library sciences, museology, data sciences etc.
 
-Develop an OAIS compliant Digital Object model to handle various content types.
-Develop an OAIS compliant digital preservation system and migrate the current digital resources into that system.
-Streamline and bring online digitization and digital preservation processes.
-Semi or full automation of at least 60% of scanning.
-Develop robust and user friendly discovery mechanisms with capabilities such as search, browse, multimedia and collaboration.
-Identify and support activities involved in long-term preservation.
+== Major Goals - Three Years ==
+*Develop an OAIS compliant Digital Object model to handle various content types.
+*Develop an OAIS compliant digital preservation system and migrate the current digital resources into that system.
+*Streamline and bring online digitization and digital preservation processes.
+*Semi or full automation of at least 60% of scanning.
+*Develop robust and user friendly discovery mechanisms with capabilities such as search, browse, multimedia and collaboration.
+*Identify and support activities involved in long-term preservation.
+*Create a LOCKSS server to distribute public domain resources.
+*Build capacity to develop and maintain complex software projects.
+*Develop an information portal (example Noolaham Blog) to collect and share digital preservation and related subject matters.  Build a community around that portal.
+*Identify accessibility issues and undertake pilot projects to make Noolaham Foundation resources available to differently abled people.
+*Undertake pilot projects in collaboration with other organizations to develop Tamil Optical Character software.
 
-Create a LOCKSS server to distribute public domain resources.
-Build capacity to develop and maintain complex software projects.
-Develop an information portal (example Noolaham Blog) to collect and share digital preservation and related subject matters.  Build a community around that portal.
-Identify accessibility issues and undertake pilot projects to make Noolaham Foundation resources available to differently abled people.
-Undertake pilot projects in collaboration with other organizations to develop Tamil Optical Character software.
-
-
-
-
-Strategic Priorities
+== Strategic Priorities ==
 To  build and sustain an advanced technical infrastructure, following strategies are formulated to address the issues and challenges( risks) identified above.
 
 1.     Adequate Resource Allocation for Technology
