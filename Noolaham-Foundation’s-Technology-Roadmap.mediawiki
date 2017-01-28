@@ -144,57 +144,63 @@ Noolaham Foundation '''lacks a knowledge base''' (ideas, resources, notes, conta
 == Strategic Priorities ==
 To  build and sustain an advanced technical infrastructure, following strategies are formulated to address the issues and challenges( risks) identified above.
 
-1.     Adequate Resource Allocation for Technology
+1.     '''Adequate Resource Allocation for Technology'''
+
 Noolaham Foundation must make an active commitment to invest in technology.  Realistic cost assessments and resource allocation is the first step in building the technical infrastructure required by the Foundation.
 
-2.    Implementation of Open Archival Information System (OAIS) based Standards and
-Technologies
+2.    '''Implementation of Open Archival Information System (OAIS) based Standards and
+Technologies'''
+
 OAIS is the internationally recognized reference model for digital archives.  OAIS and related standards help ensure quality in all of Noolaham Foundation’s activities, including acquisition, rights management, metadata, administration and accessibility.
 
-3.    Build Technical Capacity and Communities of Practice
+3.    '''Build Technical Capacity and Communities of Practice'''
+
 Noolaham Foundation needs to expand its expertise in executing technology projects such as software development.  This requires a different set of processes and management expertise than digitization or documentation projects.  Digital preservation technologies require expertise in specialized areas.  Noolaham Foundation needs to develop resources and training opportunities for volunteers to develop skillsets in these areas.  
 
-4.    User Centered Approach
+4.    '''User Centered Approach'''
+
 All of Noolaham Foundation’s projects aim to provide immediate and practical results to its user community.  Listening to user input, measuring and improving user reach and user friendly user interfaces are some methods for user centered development.
 
-5.    Develop Self Sufficient and Shared Infrastructure
+5.    '''Develop Self Sufficient and Shared Infrastructure'''
+
 As a maturing archiving organization, Noolaham Foundation strive to develops self-sufficient hardware, software and system infrastructure to support all its activities.  When appropriate Noolaham Foundation shall collaborate with partner organizations to develop shared infrastructure.  
 
-6.    Free and Open Source Technologies
+6.    '''Free and Open Source Technologies'''
+
 As an organization founded on the principles of Free and Open Access to knowledge resources, Noolaham Foundation is committed to using and developing Free and Open Sources technologies in all of its levels of operations, specially in digital preservation related technologies.
 
-Action Plan
-Approaches to Technology Development
-Focus resources on developing core competencies (please see section below for details) in digital preservation and digital library services.  Develop expertise in a set of FOSS technology ecosystems.
+== Action Plan ==
+=== Approaches to Technology Development ===
+Focus resources on developing '''core competencies''' (please see section below for details) in digital preservation and digital library services.  Develop expertise in a set of FOSS technology ecosystems.
 
-Noolaham Foundation should follow the Internet Archive model of keeping it simple.  As stated by Brewster Kahle, “we don’t do anything that isn’t immediately obvious to college students with Linux on their dorm-room desktop”.  
+Noolaham Foundation should follow the Internet Archive model of '''keeping it simple.'''  As stated by Brewster Kahle, “we don’t do anything that isn’t immediately obvious to college students with Linux on their dorm-room desktop”.  
 
-Use well defined, time bound development cycles to produce usable end products.  Develop a project model to make use of varied resources such as experts, volunteers, contractors and staff.  
+Use well defined, '''time bound development cycles''' to produce usable end products.  Develop a project model to make use of varied resources such as experts, volunteers, contractors and staff.  
 
-Develop technical infrastructure as shared infrastructure in collaboration with partner organizations.
+Develop technical infrastructure as '''shared infrastructure''' in collaboration with partner organizations.
 
-Research, Collaboration, Development and Innovation
+=== Research, Collaboration, Development and Innovation ===
 Digital repository, digital preservation, digital library, metadata etc demand ongoing focused, research, collaboration, development and innovation.  Noolaham Foundation must recognize this need and create special hybrid research and development groups to meet its needs.  
 
 Data analytics (process data, usage data and engagement data) should inform the technological and organizational development of the Foundation.
 
-Develop Interoperable Digital Preservation/Repository System
-All of Noolaham Foundation’s projects should make use of the following proposed interoperable digital repository and digital preservation services.  Every resource deposited to a Noolaham Foundation project should have basic attributes such as metadata, identification and services associated with them.  Thus, each digital object can be deposited to the Noolaham Foundation Primary Repository System with ease.  If a resource is deposited with one project, collections mechanisms should have access to that resource and related services.  For example, if a book is deposited with the Pallikoodam project, Noolaham Digital LIbrary project need not have to digitalize or add metadata again.  
+=== Develop Interoperable Digital Preservation/Repository System ===
+All of Noolaham Foundation’s projects should make use of the following proposed interoperable digital repository and digital preservation services.  Every resource deposited to a Noolaham Foundation project should have basic attributes such as metadata, identification and services associated with them.  '''Thus, each digital object can be deposited to the Noolaham Foundation Primary Repository System with ease.'''  If a resource is deposited with one project, collections mechanisms should have access to that resource and related services.  For example, if a book is deposited with the Pallikoodam project, Noolaham Digital LIbrary project need not have to digitalize or add metadata again.  
 
 Noolaham Digital Library project should be able to harvest the resource  and metadata from the Pallikoodam repository.  Another example is if Noolaham Canada develops a digital repository for Canadian Tamil Publications, those resources should be harvested and searchable by Noolaham Digital Library or other collection mechanisms.  
 
-Develop a Digital Object Model that can be used across all of Noolaham Foundation’s projects and other similar organizations.  
+Develop a '''Digital Object Model''' that can be used across all of Noolaham Foundation’s projects and other similar organizations.  
 
-Develop and deploy a Interoperable Digital Repository Management System (s) that will provide digital preservation services, including metadata management, storage, access control, workflows, search, ingestion, Persistent Identifiers (PID) and cataloging.  Have mechanisms to ingest user contributed content.   
+Develop and deploy a '''Interoperable Digital Repository Management System (s)''' that will provide '''digital preservation services''', including metadata management, storage, access control, workflows, search, ingestion, Persistent Identifiers (PID) and cataloging.  Have mechanisms to ingest user contributed content.   
 
 Setups to consider:
 * Peer Repositories can deposit it into or update a Primary Repository
 * Primary Repository can deposit into Peer Repositories
 The end result will be the same.  But the workflow and administrative processing will be different.
 
-Develop Digital Library solutions to provide browse, search, other discovery mechanisms such as keywords, export, and user community features such as review and social media.
+Develop '''Digital Library''' solutions to provide browse, search, other discovery mechanisms such as keywords, export, and user community features such as review and social media.
 
-Implement Digital Object Identification (DOI) solution for
+Implement '''Digital Object Identification (DOI)''' solution for
 
 Develop '''Collection Mechanisms''' that will provide search, browse, and cataloging solutions for collections using the distributed repository systems.
 
