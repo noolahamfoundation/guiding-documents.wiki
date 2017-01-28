@@ -334,88 +334,91 @@ There exist an array of FOSS and commercial tools to create e-books and convert 
 *End of Life Cycle Plan
 
 == Appendix 4 - Digital Library Software Evaluation Metrics - High Level (Draft) ==
-
-Usability
-Metadata
-Storage
-Administration
-Browse
-Descriptive Meta data – Dublin Core
-File based
-Easy to upload a text file
-Search
-OAI-PMH, SWORD
-Database based
-Easy to upload an audio file
-Key Words, Tags
-Other (RDA)
-Cloud based
-Easy to upload a small/medium size video file
-Collections
-METS
-Security
-Easy to add metadata
-Multimedia Support
-PREMS
-Backup
-Easy to classify an item
-Access Control
-
-
-Distribute
-User management
-Rights Management
-
-
-
-
-Workflow management
-Social Media
-
-
-
-
-Open Source
-Mobile Interface Support
-
-
-
-
-Easy to Install
-Modern / Themable Interface
-
-
-
-
-Low-medium resource requirement
-Import Export Digital Objects as an item or in batch
-
-
-
-
-Extendable
-Multilingual interface / Localized / Unicode
-
-
-
-
-Expertise available
-Basic CMS
-
-
-
-
-
-
-User Contributions
-Share
-Review
-Tag
-Rate
-Annotate
-Add to Favourites
-You may also like
-
+{| class="wikitable"
+|-
+!Usability
+!Metadata
+!Storage
+!Administration
+|-
+|Browse
+|Descriptive Meta data – Dublin Core
+|File based
+|Easy to upload a text file
+|-
+|Search
+|OAI-PMH, SWORD
+|Database based
+|Easy to upload an audio file
+|-
+|Key Words, Tags
+|Other (RDA)
+|Cloud based
+|Easy to upload a small/medium size video file
+|-
+|Collections
+|METS
+|Security
+|Easy to add metadata
+|-
+|Multimedia Support
+|PREMS
+|Backup
+|Easy to classify an item
+|-
+|Access Control
+|
+|Distribute
+|User management
+|-
+|Rights Management
+|
+|
+|Workflow management
+|-
+|Social Media
+|
+|
+|Open Source
+|-
+|Mobile Interface Support
+|
+|
+|Easy to Install
+|-
+|Modern / Themable Interface
+|
+|
+|Low-medium resource requirement
+|-
+| Import Export Digital Objects as an item or in batch
+|
+|
+|Extendable
+|-
+|Multilingual interface / Localized / Unicode
+|
+|
+|Expertise available
+|-
+|Basic CMS
+|
+|
+|
+|-
+|User Contributions
+*Share
+*Review
+*Tag
+*Rate
+*Annotate
+*Add to Favourites
+*You may also like
+|
+|
+|
+|-
+|}
 == Appendix 5 - High Level System Diagram ==
 
 Peer Collection / Repository System < SIP/DIP - DIP/AIP > Primary Repository System [AIP]
